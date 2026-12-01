@@ -1,4 +1,4 @@
-# Hi there, I'm Jan Meri Jem Labado 👋![Uploading 25-13617-942.jpg…]()
+# Hi there, I'm Jan Meri Jem Labado 👋
 
 
 ## 👨‍💻 About Me
