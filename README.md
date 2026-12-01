@@ -20,7 +20,7 @@ New Era University
 ---
 
 ## 🛠️ Skill Sets
-* **Programming:** Java, JavaScript
+* **Programming:** Java, JavaScript, CSS
 * **Databases:** IBM DB2 Cloud
 * **Tools:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
 
