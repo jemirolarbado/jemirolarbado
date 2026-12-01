@@ -1,4 +1,5 @@
-# Hi there, I'm Jan Meri Jem Labado 👋
+# Hi there, I'm Jan Meri Jem Labado 👋![Uploading 25-13617-942.jpg…]()
+
 
 ## 👨‍💻 About Me
 I am **Jan Meri Jem Labado**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program.
